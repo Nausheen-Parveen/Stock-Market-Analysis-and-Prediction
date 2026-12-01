@@ -1,0 +1,4 @@
+Model,Best_CV_F1,Best_Parameters
+Logistic Regression,0.5200494469682491,"{'classifier__C': 0.01, 'classifier__solver': 'liblinear'}"
+KNN,0.48482295407536496,"{'classifier__metric': 'manhattan', 'classifier__n_neighbors': 9, 'classifier__weights': 'distance'}"
+Decision Tree,0.483251791236174,"{'classifier__max_depth': None, 'classifier__min_samples_leaf': 5, 'classifier__min_samples_split': 2}"

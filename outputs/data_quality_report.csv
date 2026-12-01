@@ -1,0 +1,9 @@
+Column,Data_Type,Missing_Values,Missing_Percent,Unique_Values
+Date,datetime64[us],0,0.0,463
+Open,float64,0,0.0,1885
+High,float64,0,0.0,2053
+Low,float64,0,0.0,2080
+Close,float64,0,0.0,2100
+Adj Close,float64,0,0.0,2225
+Volume,int64,0,0.0,2306
+Stock,str,0,0.0,5

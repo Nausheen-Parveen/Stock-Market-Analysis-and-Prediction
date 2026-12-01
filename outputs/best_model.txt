@@ -1,0 +1,6 @@
+Best model by held-out test F1-score: Logistic Regression
+Accuracy     0.505495
+Precision    0.478548
+Recall       0.683962
+F1 Score     0.563107
+ROC_AUC      0.516383

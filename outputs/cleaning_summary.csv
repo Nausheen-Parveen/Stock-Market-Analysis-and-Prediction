@@ -1,0 +1,2 @@
+Rows_Before_Cleaning,Rows_After_Feature_Engineering,Rows_Removed,Stocks_Retained,Start_Date,End_Date,UP_Class_Count,DOWN_OR_SAME_Class_Count
+2315,2255,60,5,2025-01-14,2026-11-12,1062,1193
